@@ -2,7 +2,7 @@ import random
 import string
 
 print("PASSWORD GENERATOR")
-length = int(input("Enter Passsword Lenght : "))
+length = int(input("Enter Passsword Length : "))
 character = string.ascii_letters + string.digits + string.punctuation
 
 password = ""
